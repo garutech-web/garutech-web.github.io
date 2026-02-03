@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gary Ortuño | Arquitecto de Soluciones & Especialista en IA</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+    <!-- Cursor personalizado -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <span>Cargando...</span>
+        </div>
+    </div>
+
+    <!-- Header/Navbar -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">GO</span>
+                <span class="logo-dot"></span>
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">Sobre Mí</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link">Tecnologías</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">Proyectos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+
+                <div class="nav-close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-paper-plane"></i> Hablemos
+                </a>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero-bg">
+                <div class="hero-shape shape-1"></div>
+                <div class="hero-shape shape-2"></div>
+                <div class="hero-shape shape-3"></div>
+                <div class="particles" id="particles"></div>
+            </div>
+
+            <div class="hero-container container">
+                <div class="hero-content">
+                    <div class="hero-subtitle">
+                        <span class="greeting">¡Hola! Soy</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="name-first">Gary</span>
+                        <span class="name-last">Ortuño</span>
+                    </h1>
+                    <div class="hero-profession">
+                        <span class="profession-text">Especialista en</span>
+                        <span class="typed-text" id="typed"></span>
+                        <span class="cursor-blink">|</span>
+                    </div>
+                    <p class="hero-description">
+                        Arquitecto de Soluciones & Especialista en Inteligencia Artificial. 
+                        Diseño y desarrollo soluciones digitales basadas en IA, automatización 
+                        y analítica avanzada. Creo sistemas que entienden, responden y evolucionan.
+                    </p>
+
+                    <div class="hero-tags">
+                        <span class="hero-tag"><i class="fas fa-robot"></i> Agentes de IA</span>
+                        <span class="hero-tag"><i class="fas fa-sitemap"></i> Arquitectura</span>
+                        <span class="hero-tag"><i class="fas fa-code"></i> Web & Mobile</span>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary btn-lg">
+                            <span>Ver Proyectos</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline btn-lg">
+                            <span>Contacto</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-social">
+                        <a href="https://github.com/" target="_blank" class="social-link" data-tooltip="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/" target="_blank" class="social-link" data-tooltip="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:tu@email.com" class="social-link" data-tooltip="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-container">
+                        <div class="image-bg"></div>
+                        <div class="image-wrapper">
+                            <img src="assets/profile.png" alt="Gary Ortuño" class="profile-img">
+                        </div>
+                        <div class="floating-card card-1">
+                            <div class="card-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="card-content">
+                                <span class="card-number" data-count="25">0</span>
+                                <span class="card-label">Agentes IA</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-2">
+                            <div class="card-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <div class="card-content">
+                                <span class="card-number" data-count="50">0</span>
+                                <span class="card-label">Proyectos</span>
+                            </div>
+                        </div>
+                        <div class="experience-badge">
+                            <span class="badge-number">IA</span>
+                            <span class="badge-text">Soluciones<br>Inteligentes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-down">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll</span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Conóceme</span>
+                    <h2 class="section-title">Sobre Mí</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-image">
+                        <div class="about-img-wrapper">
+                            <img src="assets/about.jpg?t=20260131093700" alt="Gary Ortuño" class="about-img">
+                            <div class="about-img-overlay"></div>
+                        </div>
+                        <div class="about-pattern"></div>
+                    </div>
+
+                    <div class="about-info">
+                        <h3 class="about-title">
+                            Arquitecto de Soluciones & Especialista en IA
+                        </h3>
+                        <p class="about-description">
+                            Soy <strong>Arquitecto de Soluciones</strong> y desarrollador con enfoque en 
+                            <strong>inteligencia artificial aplicada</strong>, actualmente trabajando en 
+                            <strong>KB Asesorías</strong>.
+                        </p>
+                        <p class="about-description">
+                            Mi trabajo consiste en diseñar, construir e integrar sistemas inteligentes 
+                            capaces de comunicarse de forma natural, automatizar procesos complejos y 
+                            generar información valiosa para la toma de decisiones.
+                        </p>
+                        <p class="about-description">
+                            Me apasiona combinar <strong>tecnología, diseño y pensamiento estratégico</strong> 
+                            para crear soluciones escalables, eficientes y centradas en las personas.
+                        </p>
+
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <i class="fas fa-user"></i>
+                                <div class="detail-content">
+                                    <span class="detail-label">Nombre</span>
+                                    <span class="detail-value">Gary Ortuño</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div class="detail-content">
+                                    <span class="detail-label">Ubicación</span>
+                                    <span class="detail-value">Ecuador 🇪🇨</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-language"></i>
+                                <div class="detail-content">
+                                    <span class="detail-label">Idiomas</span>
+                                    <span class="detail-value">Español / Inglés</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-briefcase"></i>
+                                <div class="detail-content">
+                                    <span class="detail-label">Disponibilidad</span>
+                                    <span class="detail-value status-available">Disponible</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-differentials">
+                            <h4><i class="fas fa-star"></i> Mi Diferencial</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Visión estratégica + ejecución técnica</li>
+                                <li><i class="fas fa-check"></i> Experiencia real en proyectos empresariales</li>
+                                <li><i class="fas fa-check"></i> Dominio de IA conversacional y de voz</li>
+                                <li><i class="fas fa-check"></i> Capacidad de traducir negocio → tecnología</li>
+                            </ul>
+                        </div>
+
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Hablemos de tu proyecto</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="services-bg">
+                <div class="services-shape"></div>
+            </div>
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Qué Hago</span>
+                    <h2 class="section-title">Servicios & Soluciones</h2>
+                    <div class="section-line"></div>
+                    <p class="section-description">
+                        No solo desarrollo software, diseño ecosistemas tecnológicos completos.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 - Agentes IA -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3 class="service-title">Agentes de Inteligencia Artificial</h3>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Agentes conversacionales por llamadas y chat</li>
+                            <li><i class="fas fa-check-circle"></i> Asistentes virtuales con lenguaje natural</li>
+                            <li><i class="fas fa-check-circle"></i> Agentes de analítica y generación de insights</li>
+                            <li><i class="fas fa-check-circle"></i> Automatización inteligente de procesos</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2 - Voz & Telefonía -->
+                    <div class="service-card featured">
+                        <div class="service-badge">Popular</div>
+                        <div class="service-icon">
+                            <i class="fas fa-phone-volume"></i>
+                        </div>
+                        <h3 class="service-title">Soluciones de Voz & Telefonía Inteligente</h3>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Centrales telefónicas con IA (call centers)</li>
+                            <li><i class="fas fa-check-circle"></i> Agentes de voz: atención, cobranzas, agendamiento</li>
+                            <li><i class="fas fa-check-circle"></i> Análisis de llamadas y detección de intención</li>
+                            <li><i class="fas fa-check-circle"></i> Integración con CRMs y ERPs</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3 - Arquitectura -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-sitemap"></i>
+                        </div>
+                        <h3 class="service-title">Arquitectura de Soluciones</h3>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Diseño de sistemas escalables y seguros</li>
+                            <li><i class="fas fa-check-circle"></i> Integración de IA con plataformas existentes</li>
+                            <li><i class="fas fa-check-circle"></i> Arquitecturas RAG y sistemas cognitivos</li>
+                            <li><i class="fas fa-check-circle"></i> Optimización de flujos tecnológicos</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 4 - Plataformas -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 class="service-title">Plataformas Inteligentes Empresariales</h3>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Plataformas internas con IA integrada</li>
+                            <li><i class="fas fa-check-circle"></i> Sistemas multi-agente colaborativos</li>
+                            <li><i class="fas fa-check-circle"></i> Dashboards con insights generados por IA</li>
+                            <li><i class="fas fa-check-circle"></i> Plataformas de autoservicio inteligente</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 5 - Analítica -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="service-title">Analítica Avanzada & Decisión Asistida</h3>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Agentes que analizan grandes volúmenes de datos</li>
+                            <li><i class="fas fa-check-circle"></i> Reportes automáticos y detección de patrones</li>
+                            <li><i class="fas fa-check-circle"></i> Business Intelligence con lenguaje natural</li>
+                            <li><i class="fas fa-check-circle"></i> Análisis predictivo: ventas, riesgos, clientes</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 6 - Desarrollo -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="service-title">Desarrollo de Software</h3>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Aplicaciones web modernas</li>
+                            <li><i class="fas fa-check-circle"></i> Apps móviles multiplataforma</li>
+                            <li><i class="fas fa-check-circle"></i> Aplicaciones de escritorio con IA</li>
+                            <li><i class="fas fa-check-circle"></i> APIs y microservicios</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 7 - Integración -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-plug"></i>
+                        </div>
+                        <h3 class="service-title">Integración & Automatización</h3>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Integración de CRMs, ERPs, sistemas legacy</li>
+                            <li><i class="fas fa-check-circle"></i> Automatización de flujos empresariales</li>
+                            <li><i class="fas fa-check-circle"></i> Orquestación con IA como "cerebro central"</li>
+                            <li><i class="fas fa-check-circle"></i> APIs externas y conexiones complejas</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 8 - Consultoría -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3 class="service-title">Consultoría Técnica & Estratégica</h3>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Diagnóstico tecnológico de empresas</li>
+                            <li><i class="fas fa-check-circle"></i> Diseño de roadmap de IA</li>
+                            <li><i class="fas fa-check-circle"></i> Evaluación de viabilidad técnica</li>
+                            <li><i class="fas fa-check-circle"></i> Mentoría técnica a equipos</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 9 - Seguridad -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="service-title">Seguridad & Gobernanza Tecnológica</h3>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Arquitectura segura para sistemas de IA</li>
+                            <li><i class="fas fa-check-circle"></i> Control de accesos y permisos</li>
+                            <li><i class="fas fa-check-circle"></i> Protección de datos sensibles</li>
+                            <li><i class="fas fa-check-circle"></i> Sistemas resilientes y tolerantes a fallos</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 10 - Infraestructura -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3 class="service-title">Infraestructura & Escalabilidad</h3>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check-circle"></i> Diseño de soluciones cloud-ready</li>
+                            <li><i class="fas fa-check-circle"></i> Arquitecturas escalables y modulares</li>
+                            <li><i class="fas fa-check-circle"></i> Contenerización con Docker</li>
+                            <li><i class="fas fa-check-circle"></i> Optimización de costos de infraestructura</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Approach Section -->
+        <section class="approach section" id="approach">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Mi Método</span>
+                    <h2 class="section-title">Enfoque de Trabajo</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="approach-grid">
+                    <div class="approach-step">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3>Entendimiento del Negocio</h3>
+                            <p>Análisis profundo de necesidades, objetivos y contexto empresarial.</p>
+                        </div>
+                    </div>
+                    <div class="approach-step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3>Diseño de Arquitectura</h3>
+                            <p>Creación de soluciones escalables, seguras y preparadas para el futuro.</p>
+                        </div>
+                    </div>
+                    <div class="approach-step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3>Implementación Tecnológica</h3>
+                            <p>Desarrollo con las mejores prácticas y tecnologías modernas.</p>
+                        </div>
+                    </div>
+                    <div class="approach-step">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3>Integración de IA</h3>
+                            <p>Incorporación de inteligencia artificial donde genere mayor valor.</p>
+                        </div>
+                    </div>
+                    <div class="approach-step">
+                        <div class="step-number">05</div>
+                        <div class="step-content">
+                            <h3>Optimización Continua</h3>
+                            <p>Mejora constante basada en datos, métricas y feedback real.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="skills-bg">
+                <div class="skills-shape"></div>
+            </div>
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Stack Tecnológico</span>
+                    <h2 class="section-title">Tecnologías</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-tabs">
+                    <button class="tab-btn active" data-tab="frontend">
+                        <i class="fas fa-palette"></i>
+                        <span>Frontend</span>
+                    </button>
+                    <button class="tab-btn" data-tab="backend">
+                        <i class="fas fa-server"></i>
+                        <span>Backend</span>
+                    </button>
+                    <button class="tab-btn" data-tab="ai">
+                        <i class="fas fa-brain"></i>
+                        <span>IA & Data</span>
+                    </button>
+                    <button class="tab-btn" data-tab="tools">
+                        <i class="fas fa-tools"></i>
+                        <span>DevOps</span>
+                    </button>
+                </div>
+
+                <div class="skills-content">
+                    <!-- Frontend -->
+                    <div class="skills-panel active" id="frontend">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript">
+                                </div>
+                                <h4 class="skill-name">TypeScript</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React">
+                                </div>
+                                <h4 class="skill-name">React</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js">
+                                </div>
+                                <h4 class="skill-name">Next.js</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+                                </div>
+                                <h4 class="skill-name">JavaScript</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="95"></div>
+                                </div>
+                                <span class="skill-percent">95%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind">
+                                </div>
+                                <h4 class="skill-name">Tailwind CSS</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">
+                                </div>
+                                <h4 class="skill-name">HTML5</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="95"></div>
+                                </div>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skills-panel" id="backend">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python">
+                                </div>
+                                <h4 class="skill-name">Python</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="95"></div>
+                                </div>
+                                <span class="skill-percent">95%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js">
+                                </div>
+                                <h4 class="skill-name">Node.js</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI">
+                                </div>
+                                <h4 class="skill-name">FastAPI</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+                                </div>
+                                <h4 class="skill-name">PostgreSQL</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+                                </div>
+                                <h4 class="skill-name">MongoDB</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis">
+                                </div>
+                                <h4 class="skill-name">Redis</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="80"></div>
+                                </div>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI & Data -->
+                    <div class="skills-panel" id="ai">
+                        <div class="skills-grid">
+                            <div class="skill-card ai-card">
+                                <div class="skill-icon">
+                                    <i class="fas fa-robot"></i>
+                                </div>
+                                <h4 class="skill-name">LLMs & GPT</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+
+                            <div class="skill-card ai-card">
+                                <div class="skill-icon">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                                <h4 class="skill-name">IA Conversacional</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="95"></div>
+                                </div>
+                                <span class="skill-percent">95%</span>
+                            </div>
+
+                            <div class="skill-card ai-card">
+                                <div class="skill-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <h4 class="skill-name">IA de Voz</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+
+                            <div class="skill-card ai-card">
+                                <div class="skill-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <h4 class="skill-name">RAG Systems</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+
+                            <div class="skill-card ai-card">
+                                <div class="skill-icon">
+                                    <i class="fas fa-network-wired"></i>
+                                </div>
+                                <h4 class="skill-name">Multi-Agent Systems</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+
+                            <div class="skill-card ai-card">
+                                <div class="skill-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                </div>
+                                <h4 class="skill-name">Analytics & BI</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="80"></div>
+                                </div>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DevOps & Tools -->
+                    <div class="skills-panel" id="tools">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker">
+                                </div>
+                                <h4 class="skill-name">Docker</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes">
+                                </div>
+                                <h4 class="skill-name">Kubernetes</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="80"></div>
+                                </div>
+                                <span class="skill-percent">80%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" alt="Azure">
+                                </div>
+                                <h4 class="skill-name">Azure</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git">
+                                </div>
+                                <h4 class="skill-name">Git</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="95"></div>
+                                </div>
+                                <span class="skill-percent">95%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub Actions">
+                                </div>
+                                <h4 class="skill-name">GitHub Actions</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                                <span class="skill-percent">85%</span>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-icon">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux">
+                                </div>
+                                <h4 class="skill-name">Linux</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Currently Working On -->
+                <div class="working-on">
+                    <h3><i class="fas fa-seedling"></i> En qué estoy trabajando</h3>
+                    <p>
+                        Actualmente exploro el potencial de la <strong>IA conversacional avanzada</strong>, 
+                        enfocándome en crear agentes capaces de:
+                    </p>
+                    <div class="working-grid">
+                        <div class="working-item">
+                            <i class="fas fa-brain"></i>
+                            <span>Comprender contexto e intención</span>
+                        </div>
+                        <div class="working-item">
+                            <i class="fas fa-comments"></i>
+                            <span>Responder de forma natural</span>
+                        </div>
+                        <div class="working-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Aprender de interacciones</span>
+                        </div>
+                        <div class="working-item">
+                            <i class="fas fa-magic"></i>
+                            <span>Mejorar la experiencia usuario–tecnología</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Mi Trabajo</span>
+                    <h2 class="section-title">Proyectos</h2>
+                    <div class="section-line"></div>
+                    <p class="section-description">
+                        Soluciones que he diseñado e implementado para diferentes desafíos empresariales.
+                    </p>
+                </div>
+
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="ai">Agentes IA</button>
+                    <button class="filter-btn" data-filter="voice">Voz & Telefonía</button>
+                    <button class="filter-btn" data-filter="analytics">Analítica</button>
+                    <button class="filter-btn" data-filter="web">Web & Mobile</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 - Agentes IA Telefónica -->
+                    <article class="project-card" data-category="ai voice">
+                        <div class="project-image">
+                            <img src="assets/Agente ia telefonica.png" alt="Agentes IA Telefónica">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" data-tooltip="Ver más">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">IA</span>
+                                <span class="tag">Voz</span>
+                                <span class="tag">Call Center</span>
+                            </div>
+                            <h3 class="project-title">Agentes IA para Atención Telefónica</h3>
+                            <p class="project-description">
+                                Sistema de agentes de voz inteligentes para call centers con detección 
+                                de intención, análisis de sentimiento y enrutamiento automático.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 - Sistema Analítica -->
+                    <article class="project-card" data-category="analytics ai">
+                        <div class="project-image">
+                            <img src="assets/sistema de analitica inteligente.png" alt="Sistema Analítica">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" data-tooltip="Ver más">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Analytics</span>
+                                <span class="tag">IA</span>
+                                <span class="tag">Dashboard</span>
+                            </div>
+                            <h3 class="project-title">Sistema de Analítica Inteligente</h3>
+                            <p class="project-description">
+                                Plataforma de BI con agentes que analizan datos, generan reportes 
+                                automáticos y detectan patrones para decisiones estratégicas.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 - Plataforma Web -->
+                    <article class="project-card" data-category="web">
+                        <div class="project-image">
+                            <img src="assets/plataforma web escalable.png" alt="Plataforma Web">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" data-tooltip="Ver más">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">PostgreSQL</span>
+                            </div>
+                            <h3 class="project-title">Plataforma Web Escalable</h3>
+                            <p class="project-description">
+                                Aplicación empresarial con arquitectura microservicios, 
+                                autenticación robusta y panel de administración completo.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 - Automatización -->
+                    <article class="project-card" data-category="ai">
+                        <div class="project-image">
+                            <img src="assets/Automatizacion de procesos.png" alt="Automatización">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" data-tooltip="Ver más">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Automatización</span>
+                                <span class="tag">IA</span>
+                                <span class="tag">Integración</span>
+                            </div>
+                            <h3 class="project-title">Automatización de Procesos Empresariales</h3>
+                            <p class="project-description">
+                                Sistema de automatización con IA como "cerebro central" que 
+                                orquesta flujos entre CRM, ERP y sistemas internos.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 - Chatbot Empresarial -->
+                    <article class="project-card" data-category="ai">
+                        <div class="project-image">
+                            <img src="assets/Asistente virtual.png" alt="Chatbot Empresarial">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" data-tooltip="Ver más">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Chatbot</span>
+                                <span class="tag">LLM</span>
+                                <span class="tag">RAG</span>
+                            </div>
+                            <h3 class="project-title">Asistente Virtual Empresarial</h3>
+                            <p class="project-description">
+                                Chatbot con arquitectura RAG, memoria conversacional y 
+                                acceso a bases de conocimiento empresariales.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 - App Mobile -->
+                    <article class="project-card" data-category="web">
+                        <div class="project-image">
+                            <img src="assets/aplicaciones movil multiplataforma.png" alt="App Mobile">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" data-tooltip="Ver más">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">React Native</span>
+                                <span class="tag">Mobile</span>
+                                <span class="tag">API</span>
+                            </div>
+                            <h3 class="project-title">Aplicación Móvil Multiplataforma</h3>
+                            <p class="project-description">
+                                App móvil con diseño moderno, autenticación segura y 
+                                sincronización en tiempo real con backend.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="projects-more">
+                    <a href="https://github.com/" target="_blank" class="btn btn-outline">
+                        <span>Ver más en GitHub</span>
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section class="research section" id="research">
+            <div class="research-bg">
+                <div class="research-shape"></div>
+            </div>
+            <div class="container">
+                <div class="section-header light">
+                    <span class="section-subtitle">Exploración</span>
+                    <h2 class="section-title">Investigación & Desarrollo</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="research-grid">
+                    <div class="research-card">
+                        <div class="research-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Modelos de Lenguaje</h3>
+                        <p>Sistemas multi-agente y orquestación de LLMs para tareas complejas</p>
+                    </div>
+                    <div class="research-card">
+                        <div class="research-icon">
+                            <i class="fas fa-microphone-alt"></i>
+                        </div>
+                        <h3>IA en Tiempo Real</h3>
+                        <p>Procesamiento de voz, streaming y respuesta instantánea</p>
+                    </div>
+                    <div class="research-card">
+                        <div class="research-icon">
+                            <i class="fas fa-comment-dots"></i>
+                        </div>
+                        <h3>Experiencia Conversacional</h3>
+                        <p>Interacciones naturales, contextuales y memorables</p>
+                    </div>
+                    <div class="research-card">
+                        <div class="research-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Observabilidad de IA</h3>
+                        <p>Logs, métricas, trazabilidad y control de sistemas inteligentes</p>
+                    </div>
+                    <div class="research-card">
+                        <div class="research-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Ética & IA Responsable</h3>
+                        <p>Uso ético, transparente y beneficioso de la inteligencia artificial</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects I Can Lead Section -->
+        <section class="lead-projects section" id="lead-projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Capacidades</span>
+                    <h2 class="section-title">Tipos de Proyectos que Puedo Liderar</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="lead-grid">
+                    <div class="lead-item">
+                        <i class="fas fa-robot"></i>
+                        <span>Implementación de agentes de IA empresariales</span>
+                    </div>
+                    <div class="lead-item">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>Transformación digital con IA</span>
+                    </div>
+                    <div class="lead-item">
+                        <i class="fas fa-headset"></i>
+                        <span>Automatización de call centers</span>
+                    </div>
+                    <div class="lead-item">
+                        <i class="fas fa-chart-pie"></i>
+                        <span>Plataformas de analítica avanzada</span>
+                    </div>
+                    <div class="lead-item">
+                        <i class="fas fa-exchange-alt"></i>
+                        <span>Migración y modernización de sistemas</span>
+                    </div>
+                    <div class="lead-item">
+                        <i class="fas fa-cogs"></i>
+                        <span>Integración de sistemas complejos</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Hablemos</span>
+                    <h2 class="section-title">Contacto</h2>
+                    <div class="section-line"></div>
+                    <p class="section-description">
+                        ¿Tienes un proyecto, idea o desafío tecnológico? Hablemos.
+                    </p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:tu@email.com">tu@email.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>LinkedIn</h4>
+                                <a href="https://linkedin.com/" target="_blank">Gary Ortuño</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/" target="_blank">@garyortuno</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Ubicación</h4>
+                                <span>Ecuador 🇪🇨</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-cta">
+                            <h3>¿Listo para transformar tu negocio con IA?</h3>
+                            <p>Agenda una llamada y exploremos cómo puedo ayudarte.</p>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" name="name" id="name" class="form-input" placeholder=" " required>
+                            <label for="name" class="form-label">Nombre completo</label>
+                            <span class="form-highlight"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" name="email" id="email" class="form-input" placeholder=" " required>
+                            <label for="email" class="form-label">Email</label>
+                            <span class="form-highlight"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" name="subject" id="subject" class="form-input" placeholder=" " required>
+                            <label for="subject" class="form-label">Asunto</label>
+                            <span class="form-highlight"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea name="message" id="message" class="form-input form-textarea" placeholder=" " required></textarea>
+                            <label for="message" class="form-label">Cuéntame sobre tu proyecto</label>
+                            <span class="form-highlight"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg btn-block">
+                            <span>Enviar Mensaje</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,64L48,69.3C96,75,192,85,288,80C384,75,480,53,576,48C672,43,768,53,864,69.3C960,85,1056,107,1152,101.3C1248,96,1344,64,1392,48L1440,32L1440,120L1392,120C1344,120,1248,120,1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-text">GO</span>
+                        <span class="logo-dot"></span>
+                    </a>
+                    <p class="footer-description">
+                        Arquitecto de Soluciones especializado en crear sistemas inteligentes 
+                        que entienden, responden y evolucionan.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#about">Sobre Mí</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#projects">Proyectos</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Sígueme</h4>
+                    <div class="social-links">
+                        <a href="https://github.com/" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:tu@email.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gary Ortuño. Todos los derechos reservados.</p>
+                <p>Hecho con <i class="fas fa-heart"></i> en Ecuador</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
