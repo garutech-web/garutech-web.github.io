@@ -338,15 +338,15 @@ document.addEventListener('DOMContentLoaded', function() {
             const subject = formData.get('subject');
             const message = formData.get('message');
 
-            // Create mailto link
-            const mailtoLink = `mailto:vrubinr501@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Nombre: ${name}\nEmail: ${email}\n\nMensaje:\n${message}`)}`;
+            // Open the user's mail client with the form content prefilled.
+            const mailtoLink = `mailto:garyjosue19@gmail.com?cc=${encodeURIComponent('gortuno@kbasesorias.com')}&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Nombre: ${name}\nEmail: ${email}\n\nMensaje:\n${message}`)}`;
             
             window.location.href = mailtoLink;
             
-            // Show success message
+            // Reflect that the form opens an email composer instead of sending directly.
             const btn = this.querySelector('button[type="submit"]');
             const originalText = btn.innerHTML;
-            btn.innerHTML = '<i class="fas fa-check"></i> ¡Mensaje Enviado!';
+            btn.innerHTML = '<i class="fas fa-check"></i> Abriendo correo...';
             btn.style.background = '#10b981';
             
             setTimeout(() => {
